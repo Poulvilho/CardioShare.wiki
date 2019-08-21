@@ -1,2 +1,11 @@
 * [CardioShare](https://github.com/Poulvilho/CardioShare/wiki/Home)
-* [Competências do Engenheiro](https://github.com/Poulvilho/CardioShare/wiki/Competencias)
+
+_____
+
+#### Sobre o Produto:
+
+_____
+
+#### Atividades:
+
+* [Competências do Engenheiro](https://github.com/Poulvilho/CardioShare/wiki/Competências-do-Engenheiro)
