@@ -4,6 +4,8 @@ _____
 
 #### Sobre o Produto:
 
+* [Requisitos do Cliente](https://github.com/Poulvilho/CardioShare/wiki/Requisitos-Cliente)
+
 _____
 
 #### Atividades:
