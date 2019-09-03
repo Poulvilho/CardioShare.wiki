@@ -2,17 +2,25 @@
 
 ## Sumário
 [1- Confiabilidade](#Confiabilidade)  
-[2- Durabilidade](#Durabilidade)  
-[3- Portabilidade](#Portabilidade)  
-[4- Exportar Dados](#Exportar-Dados)  
-[5- Estética](#Estética)  
-[6- Custo](#Custo)  
-[7- Descarte](#Descarte)  
+[2- Usabilidade](#Usabilidade)  
+[3- Durabilidade](#Durabilidade)  
+[4- Portabilidade](#Portabilidade)  
+[5- Exportar Dados](#Exportar-Dados)  
+[6- Estética](#Estética)  
+[7- Custo](#Custo)  
+[8- Descarte](#Descarte)  
 
 ## Confiabilidade
 
-* Gerar uma análise confiável e disposta de forma compreensível para um profissional não médico.
-* Funcionar em qualquer tipo de pessoa.
+* Gerar uma análise confiável.
+* Funcionar em qualquer pessoa.
+
+## Usabilidade
+
+* Ser fácil de se usar.
+* Ser rápido para ligar.
+* Gerar uma análise disposta de forma compreensível para um profissional não médico.
+* Gerar rápido a análise.
 
 ## Durabilidade
 
